@@ -195,16 +195,6 @@ twilio api:core:incoming-phone-numbers:update \
 
 Enable Emergency Calling on the SIP Domain in the Twilio console.
 
-## Cost
-
-| Resource | Cost |
-|---|---|
-| Twilio DID | ~$1/mo |
-| Inbound PSTN → SIP | ~$0.0085/min |
-| Outbound SIP → PSTN | ~$0.014/min |
-| SIP Domain / registration | Free |
-| **Per rep at modest volume** | **~$15–40/mo** |
-
 ## License
 
 MIT
